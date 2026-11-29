@@ -1,0 +1,71 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="fx.css">
+<style>
+.top{position:absolute;top:190px;left:60px;right:60px;display:flex;align-items:center;justify-content:space-between;z-index:40}
+.brk{background:var(--red);color:#fff;font-weight:800;font-size:44px;padding:14px 34px;border-radius:12px;display:flex;align-items:center;gap:16px}
+.brk i{width:20px;height:20px;border-radius:50%;background:#fff;display:inline-block;animation:blink 1s steps(1) infinite}
+.date{color:var(--mute);font-size:34px;font-weight:600}
+.ticker{position:absolute;bottom:160px;left:0;right:0;height:90px;background:var(--red);overflow:hidden;z-index:40;display:flex;align-items:center}
+.ticker .lab{position:absolute;right:0;top:0;bottom:0;background:#fff;color:var(--red);font-weight:800;font-size:38px;padding:0 30px;display:flex;align-items:center;z-index:2}
+.ticker .run{white-space:nowrap;font-size:38px;font-weight:600;animation:tick 23s linear both}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(60%)}}
+.idx{display:inline-block;color:#fff;background:var(--red);font-weight:800;font-size:40px;width:76px;height:76px;border-radius:50%;line-height:76px;text-align:center}
+.who{display:flex;align-items:center;gap:24px;justify-content:center}
+.who img{height:110px;filter:brightness(0) invert(1)}
+.big{font:800 260px Alex;color:var(--teal);line-height:1;direction:ltr}
+.kp{display:flex;gap:30px;justify-content:center}
+.kp .chip b{color:#fff}
+.note{position:absolute;left:90px;right:90px;text-align:center;font-size:44px;font-weight:600;line-height:1.5}
+.q{font:800 230px Alex;color:var(--red);line-height:1}
+</style></head><body>
+<div class="bgfx"></div><div class="grid"></div>
+<img class="logo" src="assets/logo-light.png"><div class="studio" style="bottom:90px">NMD Studio</div>
+<div class="top"><div class="brk"><i></i>نشرة NMD #3</div><div class="date">آخر أسبوع بتشرين الثاني</div></div>
+<div class="ticker glob"><div class="lab">بالأرقام</div><div class="run">&nbsp;&nbsp;&nbsp;&nbsp;نعمان: 16 محادثة بـ57 ₪ · بيانكو: 25 محادثة بـ490 ₪ · الهدف دايمًا محادثة، مش لايك · ابعت «فحص» بالخاص · نعمان: 16 محادثة بـ57 ₪ · بيانكو: 25 محادثة بـ490 ₪ · الهدف دايمًا محادثة، مش لايك · ابعت «فحص» بالخاص</div></div>
+
+<!-- S1 intro -->
+<div class="scene" data-s="0" data-e="3.5">
+  <div class="center h1 rgb" style="top:520px">شو صار<br>هالأسبوع<br>عند <span class="t">زباينّا</span>؟</div>
+  <div class="center sub a" style="top:1060px;animation-delay:.5s"><span style="direction:ltr;unicode-bidi:isolate">22–28/11</span> · أرقام حقيقية من مدير الإعلانات</div>
+  <div class="center a" style="top:1220px;animation-delay:.9s"><span class="chip">2 أخبار + سؤال</span></div>
+</div>
+
+<!-- S2 numan -->
+<div class="scene" data-s="3.5" data-e="9">
+  <div class="center g" style="top:360px"><span class="idx">1</span></div>
+  <div class="center who a" style="top:480px;animation-delay:.1s"><img src="assets/numan-light.png"><span class="h2" style="font-size:64px">المحامي نعمان</span></div>
+  <div class="center" style="top:700px"><div class="big" id="n1">0</div><div class="sub" style="margin-top:10px">محادثة واتساب بأسبوع</div></div>
+  <div class="center kp" style="top:1130px"><span class="chip si" style="animation-delay:1.4s">صرف <b>57 ₪</b></span><span class="chip si" style="animation-delay:1.7s">للمحادثة <b>3.58 ₪</b></span></div>
+  <div class="note a" style="top:1290px;animation-delay:2.4s">الحملة الثانية للمكتب مكمّلة،<br>بنفس الطريقة: <span class="t">الهدف محادثة</span>.</div>
+</div>
+
+<!-- S3 bianco -->
+<div class="scene" data-s="9" data-e="14.5">
+  <div class="center g" style="top:360px"><span class="idx">2</span></div>
+  <div class="center who a" style="top:480px;animation-delay:.1s"><img src="assets/bianco-light.png" style="height:120px"><span class="h2" style="font-size:64px">مطابخ بيانكو</span></div>
+  <div class="center" style="top:700px"><div class="big" id="n2">0</div><div class="sub" style="margin-top:10px">محادثة واتساب بأسبوع</div></div>
+  <div class="center kp" style="top:1130px"><span class="chip si" style="animation-delay:1.4s">صرف <b>490 ₪</b></span><span class="chip si" style="animation-delay:1.7s">للمحادثة <b>19.6 ₪</b></span></div>
+  <div class="note a" style="top:1290px;animation-delay:2.4s">أغلى؟ آه. بس هاد <span class="t">مطبخ</span>:<br>محادثة وحدة ممكن تصير مشروع كامل.</div>
+</div>
+
+<!-- S4 question -->
+<div class="scene" data-s="14.5" data-e="18.5">
+  <div class="center g" style="top:380px"><span class="tag" style="color:#fff;background:rgba(208,16,43,.25);border-color:var(--red)">سؤال الأسبوع</span></div>
+  <div class="center q p" style="top:520px;animation-delay:.2s">؟</div>
+  <div class="center h2 a" style="top:800px;animation-delay:.4s">قديش بيسوى إلك<br><span class="t">زبون واحد</span>؟</div>
+  <div class="center sub a" style="top:1090px;animation-delay:1s">هيك بتعرف قديش مسموح<br>تدفع على كل محادثة.</div>
+</div>
+
+<!-- S5 CTA -->
+<div class="scene" data-s="18.5" data-e="23">
+  <div class="center h2 a" style="top:430px">بدّك مصلحتك<br>بالنشرة <span class="t">الجاية</span>؟</div>
+  <div class="center sub a" style="top:720px;animation-delay:.2s">فحص مجاني، 15 دقيقة</div>
+  <div class="center" style="top:880px"><span class="btn p" style="animation-delay:.4s">ابعت «فحص» بالخاص</span></div>
+  <div class="center sub f" style="top:1180px;animation-delay:1s">بنجيب زباين، مش لايكات.</div>
+</div>
+<script src="fx.js"></script>
+<script>
+window.CUR=[[19.4,820,1400,0],[20.4,560,960,0],[20.8,560,960,1],[22,560,960,0]];
+window.COUNT=[['n1',0,16,4,1.4],['n2',0,25,9.5,1.4]];
+window.onT=t=>fxT(t);
+</script>
+</body></html>
