@@ -1,0 +1,74 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="fx.css">
+<style>
+.scene{transform:translateY(80px)}
+.blurgrid{position:absolute;top:640px;left:70px;right:70px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.bn{background:#0f1a21;border:3px solid #1f3640;border-radius:26px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 92px Alex;color:var(--teal);direction:ltr}
+.bn span{filter:blur(30px)}
+.bn small{font:600 28px Alex;color:var(--mute);direction:rtl;margin-top:6px}
+.lock{font-size:34px;color:var(--alert);font-weight:800;direction:rtl}
+.step{position:absolute;left:80px;right:80px}
+.num{display:inline-block;width:120px;height:120px;border-radius:50%;border:5px solid var(--teal);color:var(--teal);font:800 66px Alex;line-height:110px;text-align:center}
+.card{background:#0f1a21;border:3px solid #1f3640;border-radius:30px;padding:40px 44px;margin-top:40px}
+.kv{display:flex;justify-content:space-between;font-size:38px;font-weight:600;padding:16px 0;border-bottom:2px solid #1f3640}
+.kv:last-child{border:0}.kv b{direction:ltr;unicode-bidi:isolate}
+.ok{color:var(--teal);font-weight:800}.wait{color:#E5B84D;font-weight:800}
+.gate{display:flex;gap:22px;justify-content:center;margin-top:20px}
+</style></head><body>
+<div class="bgfx"></div><div class="grid"></div>
+<img class="logo" src="assets/logo-light.png"><div class="studio">NMD Studio</div>
+
+<!-- S1 hook: أرقام مغبّشة من أول فريم -->
+<div class="scene" data-s="0" data-e="4.2">
+  <div class="center h1 rgb" style="top:200px;font-size:88px">عنا أرقام أحلى<br>من اللي بتشوفها.</div>
+  <div class="blurgrid">
+    <div class="bn"><span>11,706</span><small class="lock">🔒 بتستنى موافقة</small></div>
+    <div class="bn"><span>4,391</span><small class="lock">🔒 بتستنى موافقة</small></div>
+    <div class="bn"><span>415</span><small class="lock">🔒 بتستنى موافقة</small></div>
+    <div class="bn"><span>19.6</span><small class="lock">🔒 بتستنى موافقة</small></div>
+  </div>
+  <div class="center h2 a" style="top:1150px;animation-delay:1.2s">وما <span style="color:var(--alert)">بننشرها</span>.</div>
+</div>
+
+<!-- S2 gate 1 -->
+<div class="scene" data-s="4.2" data-e="8.6">
+  <div class="center g" style="top:230px"><span class="tag">ورا الكواليس · كل رقم بيمرّ بـ3 فحوصات</span></div>
+  <div class="step" style="top:400px;text-align:center"><span class="num p">1</span><div class="h2 a" style="margin-top:30px;animation-delay:.2s">من وين <span class="t">إجا</span>؟</div>
+  <div class="card si" style="animation-delay:.8s;text-align:right"><div class="kv"><span>المصدر</span><span class="ok">مدير الإعلانات ✓</span></div><div class="kv"><span>من الذاكرة؟</span><span style="color:var(--alert);font-weight:800">ممنوع</span></div></div>
+  <div class="sub a" style="margin-top:44px;animation-delay:1.6s">رقم بلا مصدر، ما بينكتب.</div></div>
+</div>
+
+<!-- S3 gate 2 -->
+<div class="scene" data-s="8.6" data-e="13">
+  <div class="step" style="top:330px;text-align:center"><span class="num p g">2</span><div class="h2 a" style="margin-top:30px;animation-delay:.2s">بأي <span class="t">فترة</span>؟</div>
+  <div class="card si" style="animation-delay:.8s"><div class="h2" style="font-size:70px"><span style="text-decoration:line-through;color:var(--mute)">53 محادثة</span></div><div class="h2 a" style="font-size:70px;margin-top:20px;animation-delay:1.6s">53 محادثة <span class="t">بـ5 أيام</span></div></div>
+  <div class="sub a" style="margin-top:44px;animation-delay:2.2s">رقم بلا تاريخ ما إله معنى.</div></div>
+</div>
+
+<!-- S4 gate 3 -->
+<div class="scene" data-s="13" data-e="17.6">
+  <div class="step" style="top:330px;text-align:center"><span class="num p g">3</span><div class="h2 a" style="margin-top:30px;animation-delay:.2s">الزبون <span class="t">موافق</span>؟</div>
+  <div class="card si" style="animation-delay:.8s;text-align:right"><div class="kv"><span>زبون أ</span><span class="ok">موافق ✓ بينشر</span></div><div class="kv"><span>زبون ب</span><span class="wait">⏳ بيستنى</span></div><div class="kv"><span>زبون ج</span><span class="wait">⏳ بيستنى</span></div></div>
+  <div class="sub a" style="margin-top:44px;animation-delay:1.8s">أرقامك إلك. بدون موافقتك<br>بتضل عنا.</div></div>
+</div>
+
+<!-- S5 correct -->
+<div class="scene" data-s="17.6" data-e="21.4">
+  <div class="center h2 rgb" style="top:430px">ورقم طلع غلط؟</div>
+  <div class="center h2 a" style="top:620px;animation-delay:.5s">منصحّحه.<br><span class="t">حتى لو الصح أصغر.</span></div>
+  <div class="center a" style="top:980px;animation-delay:1.2s"><span class="chip">أرقام أقل، بس حقيقية.</span></div>
+</div>
+
+<!-- S6 CTA -->
+<div class="scene" data-s="21.4" data-e="26">
+  <div class="center h2 a" style="top:400px">بدّك أرقام حقيقية<br>عن <span class="t">مصلحتك</span>؟</div>
+  <div class="center sub a" style="top:700px;animation-delay:.2s">فحص مجاني، 15 دقيقة</div>
+  <div class="center" style="top:860px"><span class="btn p" style="animation-delay:.4s">ابعت «فحص» بالخاص</span></div>
+  <div class="center sub f" style="top:1160px;animation-delay:1s">بنجيب زباين، مش لايكات.</div>
+</div>
+<script src="fx.js"></script>
+<script>
+window.CUR=[[22.2,820,1440,0],[23.2,560,1020,0],[23.6,560,1020,1],[25,560,1020,0]];
+window.COUNT=[];
+window.onT=t=>fxT(t);
+</script>
+</body></html>

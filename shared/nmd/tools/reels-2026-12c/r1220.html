@@ -1,0 +1,78 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="fx.css">
+<style>
+.scene{transform:translateY(80px)}
+.big{font:800 300px Alex;color:var(--alert);line-height:1;direction:ltr}
+.phone{position:absolute;top:620px;left:50%;margin-left:-210px;width:420px;height:740px;border-radius:50px;border:6px solid #24414b;background:#0f1a21;overflow:hidden}
+.phone .bar{position:absolute;left:0;right:0;bottom:0;height:12px;background:#1f3640}
+.phone .prog{height:100%;background:var(--alert);transform-origin:right;animation:grow 2.6s linear both}
+.swipe{position:absolute;left:50%;top:380px;animation:sw 1.2s ease-in-out .2s 3 both}
+@keyframes sw{0%{transform:translateY(160px);opacity:0}30%{opacity:1}100%{transform:translateY(-200px);opacity:0}}
+.tbl{position:absolute;left:60px;right:60px}
+.tr{display:grid;grid-template-columns:2.3fr 1fr 1fr;padding:26px 34px;border-bottom:2px solid #1f3640;font-size:34px;font-weight:600;align-items:center}
+.tr.hd{color:var(--mute);font-size:27px}
+.tr .n{direction:ltr;text-align:center;font-weight:800}
+.bad{color:var(--alert)}.good{color:var(--teal)}
+.hook{font-size:30px;color:var(--mute);display:block;margin-top:4px}
+</style></head><body>
+<div class="bgfx"></div><div class="grid"></div>
+<img class="logo" src="assets/logo-light.png"><div class="studio">NMD Studio</div>
+
+<!-- S1 hook -->
+<div class="scene" data-s="0" data-e="4">
+  <div class="center h2 rgb" style="top:200px;font-size:84px"><span style="color:var(--alert)">9 من كل 10</span><br>قلبوا ريل إلنا<br>بأول 3 ثواني.</div>
+  <div class="phone f"><div style="position:absolute;top:250px;left:0;right:0;text-align:center;font:800 64px Alex;color:#fff">ملف 002 📂</div><div class="swipe" style="font:800 140px Alex;color:var(--alert);margin-left:-40px">↑</div><div style="position:absolute;bottom:60px;left:0;right:0;text-align:center;font:600 34px Alex;color:var(--alert)">سحب… سحب…</div><div class="bar"><div class="prog"></div></div></div>
+</div>
+
+<!-- S2 file open -->
+<div class="scene" data-s="4" data-e="8">
+  <div class="center g" style="top:280px"><span class="tag">ملف 004 📂 صفحتنا إحنا</span></div>
+  <div class="center h2 a" style="top:420px;animation-delay:.2s">فتحنا أرقام<br><span class="t">17 ريل</span> نزّلناهم.</div>
+  <div class="center sub a" style="top:720px;animation-delay:.8s">سؤال واحد:<br>مين وقّف الناس، ومين قلبوه؟</div>
+  <div class="center a" style="top:980px;animation-delay:1.4s"><span class="chip">من Metricool · 10/11–12/12</span></div>
+</div>
+
+<!-- S3 evidence 1 -->
+<div class="scene" data-s="8" data-e="13">
+  <div class="center g" style="top:240px"><span class="tag" style="color:var(--alert);border-color:var(--alert);background:rgba(229,72,77,.12)">الدليل 1 · بلّشوا بعنوان</span></div>
+  <div class="panel tbl a" style="top:400px;animation-delay:.2s">
+    <div class="ph"><span>Instagram · Reels</span><span class="live"><i></i>LIVE DATA</span></div>
+    <div class="tr hd"><span>أول ثانية</span><span class="n">قلبوا</span><span class="n">وصول</span></div>
+    <div class="tr si" style="animation-delay:.7s"><span>«فتحنا ملف المونتاج…»</span><span class="n bad">94%</span><span class="n">14</span></div>
+    <div class="tr si" style="animation-delay:1s;border:0"><span>«ملف 002 📂»</span><span class="n bad">89%</span><span class="n">8</span></div>
+  </div>
+  <div class="center sub a" style="top:1000px;animation-delay:1.8s">بلّشنا بحالنا.<br>والناس كمّلت سحب.</div>
+</div>
+
+<!-- S4 evidence 2 -->
+<div class="scene" data-s="13" data-e="18">
+  <div class="center g" style="top:240px"><span class="tag">الدليل 2 · بلّشوا بحياة صاحب المصلحة</span></div>
+  <div class="panel tbl a" style="top:400px;animation-delay:.2s">
+    <div class="ph"><span>Instagram · Reels</span><span class="live"><i></i>LIVE DATA</span></div>
+    <div class="tr hd"><span>أول ثانية</span><span class="n">قلبوا</span><span class="n">وصول</span></div>
+    <div class="tr si" style="animation-delay:.7s"><span>«نفس الساندويش بالضبط…»</span><span class="n good">49%</span><span class="n good" id="r1">0</span></div>
+    <div class="tr si" style="animation-delay:1s;border:0"><span>«الشغل منيح… بس الصفحة ميتة»</span><span class="n good">59%</span><span class="n good" id="r2">0</span></div>
+  </div>
+  <div class="center sub a" style="top:1000px;animation-delay:1.8s">نص الناس وقّفوا.<br>والوصول <span class="t">أضعاف</span>.</div>
+</div>
+
+<!-- S5 verdict -->
+<div class="scene" data-s="18" data-e="22.4">
+  <div class="center g" style="top:330px"><span class="stamp">الحكم</span></div>
+  <div class="center h2 a" style="top:560px;animation-delay:.4s">الناس ما بتوقف<br>عشان اسمك.<br><span class="t">بتوقف لما تشوف حالها.</span></div>
+  <div class="center sub a" style="top:1020px;animation-delay:1.3s">ولهيك هاد الملف<br>ما بلّش بـ«ملف 004».</div>
+</div>
+
+<!-- S6 CTA -->
+<div class="scene" data-s="22.4" data-e="27">
+  <div class="center h2 a" style="top:400px">بدّك نفتح ملف<br>لـ<span class="t">ريلزك</span>؟</div>
+  <div class="center sub a" style="top:700px;animation-delay:.2s">فحص مجاني، 15 دقيقة</div>
+  <div class="center" style="top:860px"><span class="btn p" style="animation-delay:.4s">ابعت «فحص» بالخاص</span></div>
+  <div class="center sub f" style="top:1160px;animation-delay:1s">بنجيب زباين، مش لايكات.</div>
+</div>
+<script src="fx.js"></script>
+<script>
+window.CUR=[[23.2,820,1440,0],[24.2,560,1020,0],[24.6,560,1020,1],[26,560,1020,0]];
+window.COUNT=[['r1',0,78,14,1.2],['r2',0,113,14.3,1.2]];
+window.onT=t=>fxT(t);
+</script>
+</body></html>
