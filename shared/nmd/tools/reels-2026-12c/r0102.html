@@ -1,0 +1,102 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="fx.css">
+<style>
+.scene{transform:translateY(60px)}
+.quote{font:800 92px/1.3 Alex;color:#fff}
+.quote .q1{color:var(--alert);font-size:150px;line-height:.6;display:block;margin-bottom:20px}
+.who{display:flex;align-items:center;gap:24px;justify-content:center}
+.who img{height:96px;filter:brightness(0) invert(1)}
+.big{font:800 250px Alex;color:var(--teal);line-height:1;direction:ltr}
+.kp{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}
+.kp .chip b{color:#fff}
+.note{position:absolute;left:90px;right:90px;text-align:center;font-size:44px;font-weight:600;line-height:1.5}
+.pn{position:absolute;left:90px;right:90px}
+.bars{display:flex;align-items:flex-end;justify-content:center;gap:70px;height:360px;padding:30px 40px 0}
+.bar{width:150px;background:linear-gradient(#4AA0A8,#2b6a71);border-radius:16px 16px 0 0;transform-origin:bottom;animation:vgrow .7s cubic-bezier(.2,.8,.2,1) both;position:relative}
+.bar b{position:absolute;top:-62px;left:0;right:0;text-align:center;font:800 48px Alex;direction:ltr}
+.bl{display:flex;justify-content:center;gap:70px;padding:16px 40px 26px;color:var(--mute);font-size:30px;font-weight:600}
+.bl span{width:150px;text-align:center}
+.yr{font:800 330px Alex;line-height:1;direction:ltr;color:#fff}
+.yr span{color:var(--teal)}
+.arrow{font:800 120px Alex;color:var(--mute);direction:ltr}
+.old{font:800 150px Alex;color:var(--mute);text-decoration:line-through;text-decoration-color:var(--alert);text-decoration-thickness:10px;direction:ltr}
+.chk{display:flex;flex-direction:column;gap:26px;align-items:center}
+.chk div{font-size:52px;font-weight:600}
+.chk b{color:var(--teal)}
+</style></head><body>
+<div class="bgfx"></div><div class="grid"></div>
+<img class="logo" src="assets/logo-light.png"><div class="studio">NMD Studio</div>
+
+<!-- S1 hook: صاحب المصلحة -->
+<div class="scene" data-s="0" data-e="3.6">
+  <div class="center g" style="top:330px"><span class="tag" style="color:var(--alert);background:rgba(229,72,77,.14);border-color:rgba(229,72,77,.6)">سمعناها كثير بـ2026</span></div>
+  <div class="center quote rgb" style="top:520px"><span class="q1">«</span>حطّيت مصاري<br>عالإعلانات…<br><span style="color:var(--alert)">وما إجا إشي.</span></div>
+</div>
+
+<!-- S2 title -->
+<div class="scene" data-s="3.6" data-e="6">
+  <div class="center g" style="top:380px"><span class="tag">أرقام موثّقة · بموافقة الزباين</span></div>
+  <div class="center yr p" style="top:520px;animation-delay:.1s">20<span>26</span></div>
+  <div class="center h2 a" style="top:900px;animation-delay:.3s">عند زباينا،<br><span class="t">بالأرقام.</span></div>
+</div>
+
+<!-- S3 numan -->
+<div class="scene" data-s="6" data-e="11">
+  <div class="pn panel a" style="top:260px">
+    <div class="ph"><span>مدير الإعلانات · 4 أيام</span><span class="live"><i></i>LIVE</span></div>
+    <div style="padding:40px 30px 46px;text-align:center">
+      <div class="who"><img src="assets/numan-light.png"><span class="h2" style="font-size:60px">المحامي نعمان</span></div>
+      <div class="big" id="n1" style="margin-top:40px">0</div>
+      <div class="sub">₪ للمحادثة</div>
+    </div>
+  </div>
+  <div class="center kp" style="top:1130px"><span class="chip si" style="animation-delay:1.6s">محادثات واتساب <b>98</b></span><span class="chip si" style="animation-delay:1.9s">صرف <b>60 ₪</b></span></div>
+</div>
+
+<!-- S4 retal 335 -->
+<div class="scene" data-s="11" data-e="16.5">
+  <div class="center who a" style="top:250px"><img src="assets/retal-light.png" style="height:90px"><span class="h2" style="font-size:60px">ريتال بوكس</span></div>
+  <div class="center" style="top:400px"><div class="big" id="n2" style="font-size:210px">0</div><div class="sub">محادثة واتساب · بـ2,180 ₪</div></div>
+  <div class="pn panel a" style="top:820px;animation-delay:.3s">
+    <div class="bars"><div class="bar" style="height:211px;animation-delay:.6s"><b>93</b></div><div class="bar" style="height:250px;animation-delay:.8s"><b>110</b></div><div class="bar" style="height:300px;animation-delay:1s"><b>132</b></div></div>
+    <div class="bl"><span>أيلول</span><span>تشرين 1</span><span>تشرين 2*</span></div>
+  </div>
+  <div class="center sub f" style="top:1390px;font-size:32px;animation-delay:1.4s">* لحد 18/11 · Windsor</div>
+</div>
+
+<!-- S5 retal december -->
+<div class="scene" data-s="16.5" data-e="21.5">
+  <div class="center g" style="top:250px"><span class="tag">ريتال · كانون الأول</span></div>
+  <div class="center" style="top:400px;display:flex;align-items:center;justify-content:center;gap:40px">
+    <span class="big" id="n3" style="font-size:200px">6.5</span><span class="arrow">→</span><span class="old p" style="animation-delay:.2s">6.5</span>
+  </div>
+  <div class="center sub a" style="top:640px;animation-delay:.4s">₪ للمحادثة · <span style="direction:ltr;unicode-bidi:isolate">13–22/12</span></div>
+  <div class="center panel a" style="top:820px;padding:40px;animation-delay:1.6s">
+    <div class="h2" style="font-size:62px">حملة <span class="t">رمضان</span>: <span style="direction:ltr;unicode-bidi:isolate">33</span> محادثة</div>
+    <div class="sub" style="margin-top:12px">بأول أسبوع… قبل رمضان بأكثر من شهر.</div>
+  </div>
+</div>
+
+<!-- S6 how -->
+<div class="scene" data-s="21.5" data-e="24.5">
+  <div class="center h2 a" style="top:330px">ولا رقم هون<br><span class="t">من الذاكرة.</span></div>
+  <div class="center chk" style="top:720px">
+    <div class="si" style="animation-delay:.4s"><b>✓</b> من مدير الإعلانات</div>
+    <div class="si" style="animation-delay:.8s"><b>✓</b> بفترته</div>
+    <div class="si" style="animation-delay:1.2s"><b>✓</b> بموافقة صاحب المصلحة</div>
+  </div>
+</div>
+
+<!-- S7 CTA -->
+<div class="scene" data-s="24.5" data-e="29">
+  <div class="center h2 a" style="top:380px">بدّك <span class="t" style="direction:ltr;unicode-bidi:isolate">2027</span> تبعك<br>بالأرقام؟</div>
+  <div class="center sub a" style="top:670px;animation-delay:.2s">فحص مجاني، 15 دقيقة</div>
+  <div class="center" style="top:830px"><span class="btn p" style="animation-delay:.4s">ابعت «فحص» بالخاص</span></div>
+  <div class="center sub f" style="top:1120px;animation-delay:1s">بنجيب زباين، مش لايكات.</div>
+</div>
+<script src="fx.js"></script>
+<script>
+window.CUR=[[25.4,820,1380,0],[26.4,560,990,0],[26.8,560,990,1],[28,560,990,0]];
+window.COUNT=[['n1',9,0.61,6.3,1.6,v=>v.toFixed(2)],['n2',0,335,11.2,1.5],['n3',6.5,4.4,16.8,1.5,v=>v.toFixed(1)]];
+window.onT=t=>fxT(t);
+</script>
+</body></html>
